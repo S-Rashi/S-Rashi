@@ -1,7 +1,5 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:F5EBE0,50:E3D5CA,100:D5BDAF&height=200&section=header&text=RASHI%20SAHU&fontSize=50&fontColor=6D597A&animation=fadeIn&fontAlignY=38&desc=AI%20%26%20ML%20Student%20%C2%B7%20Building%20AI%20apps%20with%20people%20in%20mind&descAlignY=58&descSize=16" />
-
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&weight=500&size=20&pause=900&color=6D597A&center=true&vCenter=true&width=620&lines=Final-year+B.Tech+CSE+(AI+%26+ML)+%40+VIT+Bhopal;Python+%C2%B7+Flask+%C2%B7+YOLOv8+%C2%B7+Hugging+Face;Emotion-aware+chatbots+and+computer+vision;Learning+in+public%2C+one+project+at+a+time" alt="Typing SVG" />
 </a>
