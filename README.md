@@ -6,7 +6,7 @@
   <img src="https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&weight=500&size=20&pause=900&color=6D597A&center=true&vCenter=true&width=620&lines=Final-year+B.Tech+CSE+(AI+%26+ML)+%40+VIT+Bhopal;Python+%C2%B7+Flask+%C2%B7+YOLOv8+%C2%B7+Hugging+Face;Emotion-aware+chatbots+and+computer+vision;Learning+in+public%2C+one+project+at+a+time" alt="Typing SVG" />
 </a>
 
-<sub>B.Tech CSE (AI &amp; ML), VIT Bhopal &nbsp;·&nbsp; Class of 2027 &nbsp;·&nbsp; CGPA 8.74</sub>
+<sub>B.Tech CSE (AI &amp; ML), VIT Bhopal &nbsp;·&nbsp; Class of 2027 &nbsp;·&nbsp; CGPA 8.78</sub>
 
 <br/><br/>
 
@@ -22,9 +22,9 @@
 
 I'm a final-year AI & ML student who likes building things people can actually use: a chatbot that notices how you're feeling, a camera that tells you how long the canteen queue is. I care about the responsible side of AI too, so privacy and safety checks go into my projects from the start.
 
-- 🔭 Currently strengthening my DSA and backend skills
-- 🌱 Exploring generative AI and computer vision
-- 🤝 Open to internships and collaborative engineering teams
+-  Currently strengthening my DSA and backend skills
+-  Exploring generative AI and computer vision
+-  Open to internships and collaborative engineering teams
 
 <br/>
 
